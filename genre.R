@@ -1,0 +1,10 @@
+movie<-data.frame(
+  genre<-c("sci-fi","thriller","horror","comedy","fantasy","action"),
+  pr<-c(25,15,10,10,15,25)
+)
+per<-pr/sum(pr)*100
+label<-paste(genre,pr,"%")
+pie(movie$pr,
+    labels=label,
+    col=c("blue","black","red","yellow","purple","orange")
+)
